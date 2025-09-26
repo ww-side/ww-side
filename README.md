@@ -1,4 +1,4 @@
-### <div align="center">Hi! I'm Daniil, a Full Stack Developer 👨‍💻 with 2.5 years of commercial experience 🚀</div>
+### <div align="center">Hi! I'm Daniil, a Full Stack Developer 👨‍💻 with 3 years of commercial experience 🚀</div>
 
 - 🔭 I specialize in building complex and scalable web applications using modern web technologies such as React, Next.js, Node.js, and others.
 
